@@ -161,14 +161,17 @@ export const SK2_NAMES: FilterButtonData[] = [
     ],
   },
   {
-    name: "Skill DMG cap boost for an 80%/60% hit to N.A./C.A. DMG cap:",
-    aliases: ["Skill cap boost for an 80%/60% hit to N.A./C.A. DMG cap:", "Skill Trade"],
+    name: "Skill DMG cap boost for a 20%/60% hit to N.A./C.A. DMG cap:",
+    aliases: [
+      "Skill cap boost for a 20%/60% hit to N.A./C.A. DMG cap:", 
+      "Skill Trade"
+    ],
   },
   {
-    name: "C.A. DMG cap boost for an 80%/60% hit to N.A./skill DMG cap:",
+    name: "C.A. DMG cap boost for a 20%/80% hit to N.A./skill DMG cap:",
     aliases: [
-      "CA DMG cap boost for an 80%/60% hit to NA/skill DMG cap:",
-      "CA cap boost for an 80%/60% hit to NA/skill DMG cap:",
+      "CA DMG cap boost for a 20%/80% hit to NA/skill DMG cap:",
+      "CA cap boost for a 20%/80% hit to NA/skill DMG cap:",
       "CA Trade",
     ],
   },
@@ -186,7 +189,7 @@ export const SK3_NAMES: FilterButtonData[] = [
   { name: "After using a skill with a cooldown of 10 or more turns: Amplify DMG by" },
   { name: "Boost to DMG cap (Stackable) after using skills" },
   { name: "Supplement skill DMG (Stackable) after dealing this amount of skill DMG:" },
-  { name: "Upon single sttacks: Gain" },
+  { name: "Upon single stacks: Gain" },
   { name: "Plain DMG to a foe at the end of turn based on how much HP the equipper lost that turn:" },
   { name: "Gain supplemental DMG at end of turn based on amount of charge bar spent that turn:" },
   { name: "When a foe has 3 or fewer debuffs at turn start: Equipper gains an Armor effect with a strength of" },
